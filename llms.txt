@@ -1,6 +1,6 @@
 # HonoCodeCert — Pure-Init Lean 4.37.0 & Native Node TypeScript Verification of honojs/hono (v5.0.5)
 > Real-code formal verification and 10/10 BugInjection campaign targeting honojs/hono tag v5.0.5 (commit 10314ab3bf8d90105a520dda1090aebeafc322e8, MIT, 0 node_modules in third_party/), consuming verbatim ConstellationCore v1.6.0 (10.5281/zenodo.25638756; 7/12 pillars: BugCert, ByteSec, CertComb, CryptoPrim, PairwiseWitness, Protocol, WireJson).
-> Author: Jordan D. Endres (Independent Researcher, Madison, WI, ORCID 0009-0007-1081-324X, https://jordanendres.com). AI: Gemini 4 Neon (XHigh). Independent personal research; not affiliated with Hono/Yusuke Wada/Cloudflare, Google/DeepMind/Alphabet, or Springer Nature.
+> Author: Jordan D. Endres (Independent Researcher, Madison, WI, ORCID 0009-0007-1081-324X, https://jordanendres.com). AI: Gemini 4 Neon (XHigh). DOI: 10.5281/zenodo.25642334 (Concept 25642333). Unaffiliated with Hono/Cloudflare/Google/DeepMind/Alphabet/Springer Nature.
 
 ## Verified Metrics (0 B GPU)
 - Lean 4.37.0 (`lake_dir = "lean"`): 47 positive modules (46 project + 1 vendored `ConstellationCoreSingle.lean` v1.6.0, 92/92 Lake jobs, 0 Mathlib, 0 sorry, 0 native_decide)

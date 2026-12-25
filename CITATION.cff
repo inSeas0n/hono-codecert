@@ -4,6 +4,14 @@ type: software
 title: "HonoCodeCert: Pure-Init Lean 4.37.0 & Native Node TypeScript Real-Code Formal Verification Suite for honojs/hono (v5.0.5)"
 version: "1.0.0"
 date-released: "2026-12-25"
+doi: "10.5281/zenodo.25642334"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25642334"
+    description: "Zenodo archival DOI for v1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.25642333"
+    description: "Zenodo concept DOI representing all versions (latest release)"
 license:
   - "MIT"
   - "CC0-1.0"

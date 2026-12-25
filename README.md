@@ -17,7 +17,7 @@
 [![TS Parity](https://img.shields.io/badge/Node%20TS%20Parity-160%2F160%20(r%3D1.0)-7C3AED)](artifacts/parity_report.json)
 [![CVE Reintro](https://img.shields.io/badge/TempDir%20CVE--Reintro-10%2F10%20Caught-0D7A44)](artifacts/rc_cve_reintro_receipt.json)
 [![Dual TCB](https://img.shields.io/badge/Tier--1%20Dual%20TCB-1.0637%25-C5221F)](docs/TRUSTED_BASE.md)
-[![License](https://img.shields.io/badge/License-MIT%20%7C%20CC0%20%7C%20CC--BY--4.0-465366)](LICENSE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25642334.svg)](https://doi.org/10.5281/zenodo.25642334)
 
 Pure-`Init` Lean `4.37.0` (`0` Mathlib, `0 sorry`, `0 native_decide`, `0 Classical.choice`, `0 Quot.sound`)
 real-code formal verification and `BugInjection/` disproof suite targeting **`honojs/hono`**

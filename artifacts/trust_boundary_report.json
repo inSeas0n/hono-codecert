@@ -1,0 +1,390 @@
+{
+  "schema_version": "hono-trust-boundary-v1",
+  "ok": true,
+  "passed": true,
+  "anti_goodhart_vendor_excluded": true,
+  "max_tier1_pct": 5.0,
+  "files_scanned": 56,
+  "project_files_scanned": 55,
+  "strata_4_project_owned": {
+    "tier1_spec_lean_loc": 64,
+    "tier2_model_lean_loc": 662,
+    "disjoint_proof_lean_loc": 1871,
+    "safe_host_ts_loc": 1597,
+    "safe_host_py_loc": 1823,
+    "safe_host_total_loc": 3420,
+    "verified_lean_project_loc": 2533,
+    "lean_python_only_loc": 4420,
+    "project_owned_total_loc": 6017,
+    "tier1_ratio_project_pct": 1.0637,
+    "tier1_ratio_lean_python_only_pct": 1.448
+  },
+  "strata_5_full_repo": {
+    "vendored_canon_loc": 4492,
+    "full_repo_total_loc": 10509,
+    "tier1_ratio_full_repo_pct": 0.609
+  },
+  "violation_count": 0,
+  "violations": [],
+  "per_file": [
+    {
+      "path": "harness/ambient.d.ts",
+      "lang": "typescript",
+      "stratum": "safe_host_ts",
+      "loc": 40
+    },
+    {
+      "path": "harness/loader.ts",
+      "lang": "typescript",
+      "stratum": "safe_host_ts",
+      "loc": 235
+    },
+    {
+      "path": "harness/run_witness.ts",
+      "lang": "typescript",
+      "stratum": "safe_host_ts",
+      "loc": 535
+    },
+    {
+      "path": "harness/test_parity.ts",
+      "lang": "typescript",
+      "stratum": "safe_host_ts",
+      "loc": 787
+    },
+    {
+      "path": "lean/Challenge.lean",
+      "lang": "lean",
+      "stratum": "disjoint_proof_lean",
+      "loc": 105
+    },
+    {
+      "path": "lean/EmitGoldenVectors.lean",
+      "lang": "lean",
+      "stratum": "disjoint_proof_lean",
+      "loc": 278
+    },
+    {
+      "path": "lean/HonoCodeCert/BugInjection/All.lean",
+      "lang": "lean",
+      "stratum": "disjoint_proof_lean",
+      "loc": 74
+    },
+    {
+      "path": "lean/HonoCodeCert/BugInjection/Historical/H1/Disproof.lean",
+      "lang": "lean",
+      "stratum": "disjoint_proof_lean",
+      "loc": 20
+    },
+    {
+      "path": "lean/HonoCodeCert/BugInjection/Historical/H1/NonVacuity.lean",
+      "lang": "lean",
+      "stratum": "disjoint_proof_lean",
+      "loc": 15
+    },
+    {
+      "path": "lean/HonoCodeCert/BugInjection/Historical/H1/Witness.lean",
+      "lang": "lean",
+      "stratum": "disjoint_proof_lean",
+      "loc": 20
+    },
+    {
+      "path": "lean/HonoCodeCert/BugInjection/Historical/H2/Disproof.lean",
+      "lang": "lean",
+      "stratum": "disjoint_proof_lean",
+      "loc": 24
+    },
+    {
+      "path": "lean/HonoCodeCert/BugInjection/Historical/H2/NonVacuity.lean",
+      "lang": "lean",
+      "stratum": "disjoint_proof_lean",
+      "loc": 14
+    },
+    {
+      "path": "lean/HonoCodeCert/BugInjection/Historical/H2/Witness.lean",
+      "lang": "lean",
+      "stratum": "disjoint_proof_lean",
+      "loc": 19
+    },
+    {
+      "path": "lean/HonoCodeCert/BugInjection/Historical/H3/Disproof.lean",
+      "lang": "lean",
+      "stratum": "disjoint_proof_lean",
+      "loc": 37
+    },
+    {
+      "path": "lean/HonoCodeCert/BugInjection/Historical/H3/NonVacuity.lean",
+      "lang": "lean",
+      "stratum": "disjoint_proof_lean",
+      "loc": 16
+    },
+    {
+      "path": "lean/HonoCodeCert/BugInjection/Historical/H3/Witness.lean",
+      "lang": "lean",
+      "stratum": "disjoint_proof_lean",
+      "loc": 23
+    },
+    {
+      "path": "lean/HonoCodeCert/BugInjection/Historical/H4/Disproof.lean",
+      "lang": "lean",
+      "stratum": "disjoint_proof_lean",
+      "loc": 28
+    },
+    {
+      "path": "lean/HonoCodeCert/BugInjection/Historical/H4/NonVacuity.lean",
+      "lang": "lean",
+      "stratum": "disjoint_proof_lean",
+      "loc": 15
+    },
+    {
+      "path": "lean/HonoCodeCert/BugInjection/Historical/H4/Witness.lean",
+      "lang": "lean",
+      "stratum": "disjoint_proof_lean",
+      "loc": 20
+    },
+    {
+      "path": "lean/HonoCodeCert/BugInjection/Historical/H5/Disproof.lean",
+      "lang": "lean",
+      "stratum": "disjoint_proof_lean",
+      "loc": 24
+    },
+    {
+      "path": "lean/HonoCodeCert/BugInjection/Historical/H5/NonVacuity.lean",
+      "lang": "lean",
+      "stratum": "disjoint_proof_lean",
+      "loc": 14
+    },
+    {
+      "path": "lean/HonoCodeCert/BugInjection/Historical/H5/Witness.lean",
+      "lang": "lean",
+      "stratum": "disjoint_proof_lean",
+      "loc": 13
+    },
+    {
+      "path": "lean/HonoCodeCert/BugInjection/Historical/H6/Disproof.lean",
+      "lang": "lean",
+      "stratum": "disjoint_proof_lean",
+      "loc": 19
+    },
+    {
+      "path": "lean/HonoCodeCert/BugInjection/Historical/H6/NonVacuity.lean",
+      "lang": "lean",
+      "stratum": "disjoint_proof_lean",
+      "loc": 19
+    },
+    {
+      "path": "lean/HonoCodeCert/BugInjection/Historical/H6/Witness.lean",
+      "lang": "lean",
+      "stratum": "disjoint_proof_lean",
+      "loc": 21
+    },
+    {
+      "path": "lean/HonoCodeCert/BugInjection/Historical/H7/Disproof.lean",
+      "lang": "lean",
+      "stratum": "disjoint_proof_lean",
+      "loc": 15
+    },
+    {
+      "path": "lean/HonoCodeCert/BugInjection/Historical/H7/NonVacuity.lean",
+      "lang": "lean",
+      "stratum": "disjoint_proof_lean",
+      "loc": 20
+    },
+    {
+      "path": "lean/HonoCodeCert/BugInjection/Historical/H7/Witness.lean",
+      "lang": "lean",
+      "stratum": "disjoint_proof_lean",
+      "loc": 29
+    },
+    {
+      "path": "lean/HonoCodeCert/BugInjection/Historical/H8/Disproof.lean",
+      "lang": "lean",
+      "stratum": "disjoint_proof_lean",
+      "loc": 32
+    },
+    {
+      "path": "lean/HonoCodeCert/BugInjection/Historical/H8/NonVacuity.lean",
+      "lang": "lean",
+      "stratum": "disjoint_proof_lean",
+      "loc": 33
+    },
+    {
+      "path": "lean/HonoCodeCert/BugInjection/Historical/H8/Witness.lean",
+      "lang": "lean",
+      "stratum": "disjoint_proof_lean",
+      "loc": 18
+    },
+    {
+      "path": "lean/HonoCodeCert/BugInjection/Mutants/M1/Disproof.lean",
+      "lang": "lean",
+      "stratum": "disjoint_proof_lean",
+      "loc": 18
+    },
+    {
+      "path": "lean/HonoCodeCert/BugInjection/Mutants/M1/NonVacuity.lean",
+      "lang": "lean",
+      "stratum": "disjoint_proof_lean",
+      "loc": 13
+    },
+    {
+      "path": "lean/HonoCodeCert/BugInjection/Mutants/M1/Witness.lean",
+      "lang": "lean",
+      "stratum": "disjoint_proof_lean",
+      "loc": 10
+    },
+    {
+      "path": "lean/HonoCodeCert/BugInjection/Mutants/M2/Disproof.lean",
+      "lang": "lean",
+      "stratum": "disjoint_proof_lean",
+      "loc": 18
+    },
+    {
+      "path": "lean/HonoCodeCert/BugInjection/Mutants/M2/NonVacuity.lean",
+      "lang": "lean",
+      "stratum": "disjoint_proof_lean",
+      "loc": 17
+    },
+    {
+      "path": "lean/HonoCodeCert/BugInjection/Mutants/M2/Witness.lean",
+      "lang": "lean",
+      "stratum": "disjoint_proof_lean",
+      "loc": 17
+    },
+    {
+      "path": "lean/HonoCodeCert/Proofs/Compositional.lean",
+      "lang": "lean",
+      "stratum": "disjoint_proof_lean",
+      "loc": 82
+    },
+    {
+      "path": "lean/HonoCodeCert/Proofs/HttpSemanticsCrypto.lean",
+      "lang": "lean",
+      "stratum": "disjoint_proof_lean",
+      "loc": 137
+    },
+    {
+      "path": "lean/HonoCodeCert/Proofs/RouterBoundary.lean",
+      "lang": "lean",
+      "stratum": "disjoint_proof_lean",
+      "loc": 139
+    },
+    {
+      "path": "lean/HonoCodeCert/Proofs/RouterStaticConfinement.lean",
+      "lang": "lean",
+      "stratum": "disjoint_proof_lean",
+      "loc": 72
+    },
+    {
+      "path": "lean/HonoCodeCert/Proofs/ValidatorBodyBounds.lean",
+      "lang": "lean",
+      "stratum": "disjoint_proof_lean",
+      "loc": 163
+    },
+    {
+      "path": "lean/HonoCodeCert/Spec/HttpSemanticsCrypto.lean",
+      "lang": "lean",
+      "stratum": "tier2_model",
+      "loc": 129
+    },
+    {
+      "path": "lean/HonoCodeCert/Spec/RouterBoundary.lean",
+      "lang": "lean",
+      "stratum": "tier2_model",
+      "loc": 236
+    },
+    {
+      "path": "lean/HonoCodeCert/Spec/RouterStaticConfinement.lean",
+      "lang": "lean",
+      "stratum": "tier2_model",
+      "loc": 124
+    },
+    {
+      "path": "lean/HonoCodeCert/Spec/SecuritySpec.lean",
+      "lang": "lean",
+      "stratum": "tier1_spec",
+      "loc": 64
+    },
+    {
+      "path": "lean/HonoCodeCert/Spec/ValidatorBodyBounds.lean",
+      "lang": "lean",
+      "stratum": "tier2_model",
+      "loc": 140
+    },
+    {
+      "path": "lean/HonoCodeCert/Spec/VectorSchema.lean",
+      "lang": "lean",
+      "stratum": "tier2_model",
+      "loc": 33
+    },
+    {
+      "path": "lean/HonoCodeCert.lean",
+      "lang": "lean",
+      "stratum": "disjoint_proof_lean",
+      "loc": 13
+    },
+    {
+      "path": "lean/Vendor/ConstellationCoreSingle.lean",
+      "lang": "lean",
+      "stratum": "vendored_canon",
+      "loc": 4492
+    },
+    {
+      "path": "lean/VerifyAxioms.lean",
+      "lang": "lean",
+      "stratum": "disjoint_proof_lean",
+      "loc": 207
+    },
+    {
+      "path": "scripts/export_artifacts.py",
+      "lang": "python",
+      "stratum": "safe_host_py",
+      "loc": 637
+    },
+    {
+      "path": "scripts/run_ts_witness.py",
+      "lang": "python",
+      "stratum": "safe_host_py",
+      "loc": 168
+    },
+    {
+      "path": "scripts/trust_audit.py",
+      "lang": "python",
+      "stratum": "safe_host_py",
+      "loc": 578
+    },
+    {
+      "path": "scripts/verify_all.py",
+      "lang": "python",
+      "stratum": "safe_host_py",
+      "loc": 156
+    },
+    {
+      "path": "tests/test_hono.py",
+      "lang": "python",
+      "stratum": "safe_host_py",
+      "loc": 284
+    }
+  ],
+  "self_test": {
+    "schema_version": "hono-trust-selftest-v1",
+    "ok": true,
+    "passed": true,
+    "total_checks": 14,
+    "passed_checks": 14,
+    "checks": {
+      "anti_goodhart_vendor_excluded": true,
+      "reject_lean_sorry_after_double_dash_string": true,
+      "reject_lean_sorry_after_quote_char_literal": true,
+      "reject_lean_hole_after_primed_ident": true,
+      "reject_lean_admit_keyword": true,
+      "reject_lean_native_decide": true,
+      "reject_js_eval_after_slash_star_string_literal": true,
+      "reject_ts_template_interpolation_eval_and_new_function": true,
+      "reject_ts_child_process_and_allow_literal": true,
+      "reject_ts_suppression_comments": true,
+      "reject_python_eval_after_string_literal": true,
+      "reject_ts_eval_and_ignore_after_quote_regex_literal": true,
+      "reject_ts_dynamic_child_process_import": true,
+      "reject_python_from_import_and_shell_true": true
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "bug_id": "H4",
+  "category": "historical_cve",
+  "advisory_id": "GHSA-74fm-fwc7-3fwp",
+  "ghsa_id": "GHSA-74fm-fwc7-3fwp",
+  "companion_advisory": null,
+  "fix_commit": "c7ff08f13b9c6cc8de72f65d0a65e4b3beb1c5dd",
+  "companion_commit": "e15d4f63d2335a62be249f9e5c315047ff5ac5dc",
+  "target_files": [
+    "src/middleware/serve-static/index.ts"
+  ],
+  "patch": "patches/H4_revert.diff",
+  "patch_sha256": "1c890a230d9b9fbd132ed3d4afed112887da5364514fde3e04a39ec15e32b02e",
+  "witness_token": "WITNESS_H4_SERVESTATIC_DOUBLE_DECODE_TRAVERSAL",
+  "lean_disproof_theorem": "HonoCodeCert.BugInjection.Historical.H4.buggy_not_safe"
+}

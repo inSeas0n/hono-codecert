@@ -1,0 +1,168 @@
+{
+  "schema": "connectome.trust_audit.cve_reintro.v1",
+  "ok": true,
+  "passed": true,
+  "verdict": "PASS_ALL_BUGS_CAUGHT",
+  "repo_root": "hono-codecert",
+  "total_cases": 10,
+  "passed_cases": 10,
+  "failed_cases": 0,
+  "live_repo_unchanged": true,
+  "cases": [
+    {
+      "case_id": "H1",
+      "category": "historical_cve",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "matched_tokens": [
+        "WITNESS_H1_PROTO_METHOD_AND_PARAM_POLLUTION"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_H1_PROTO_METHOD_AND_PARAM_POLLUTION']",
+      "stdout_tail": "WITNESS_H1_PROTO_METHOD_AND_PARAM_POLLUTION (3 clause(s) violated) src=third_party/hono/src/router/trie-router/node.ts details=clause1:TrieRouter_proto_method_polluted_Object_prototype;clause2:TrieRouter_accepted_proto_param;clause3:PatternRouter_accepted_regex_backreference",
+      "stderr_tail": ""
+    },
+    {
+      "case_id": "H2",
+      "category": "historical_cve",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "matched_tokens": [
+        "WITNESS_H2_MOUNT_AND_GETPATH_PREFIX_BYPASS"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_H2_MOUNT_AND_GETPATH_PREFIX_BYPASS']",
+      "stdout_tail": "WITNESS_H2_MOUNT_AND_GETPATH_PREFIX_BYPASS (3 clause(s) violated) src=third_party/hono/src/utils/url.ts details=clause1:getPath_dropped_first_segment(got=/secret);clause2:mount_trailing_star_stripped_wrong_prefix(got=/api/v1/public);clause3:mount_allowed_dotdot_escape(status=200)",
+      "stderr_tail": ""
+    },
+    {
+      "case_id": "H3",
+      "category": "historical_cve",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "matched_tokens": [
+        "WITNESS_H3_ROUTER_MATCH_MISMATCH_BYPASS"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_H3_ROUTER_MATCH_MISMATCH_BYPASS']",
+      "stdout_tail": "WITNESS_H3_ROUTER_MATCH_MISMATCH_BYPASS (3 clause(s) violated) src=third_party/hono/src/utils/url.ts details=clause1:TrieRouter_missed_constrained_param_trailing_slash;clause2:TrieRouter_matched_empty_middle_wildcard_segment;clause3:LinearRouter_missed_longer_constrained_alternation",
+      "stderr_tail": ""
+    },
+    {
+      "case_id": "H4",
+      "category": "historical_cve",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "matched_tokens": [
+        "WITNESS_H4_SERVESTATIC_DOUBLE_DECODE_TRAVERSAL"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_H4_SERVESTATIC_DOUBLE_DECODE_TRAVERSAL']",
+      "stdout_tail": "WITNESS_H4_SERVESTATIC_DOUBLE_DECODE_TRAVERSAL (2 clause(s) violated) src=third_party/hono/src/middleware/serve-static/index.ts details=clause1:serveStatic_double_decoded_percent_escape;clause2:serveStatic_served_escaped_rewriteRequestPath",
+      "stderr_tail": ""
+    },
+    {
+      "case_id": "H5",
+      "category": "historical_cve",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "matched_tokens": [
+        "WITNESS_H5_VALIDATOR_MULTI_MEDIA_BYPASS"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_H5_VALIDATOR_MULTI_MEDIA_BYPASS']",
+      "stdout_tail": "WITNESS_H5_VALIDATOR_MULTI_MEDIA_BYPASS (2 clause(s) violated) src=third_party/hono/src/validator/validator.ts details=clause1:validator_full_header_regex_misclassified_param_comma(status=400);clause2:validator_unclosed_quote_param_failed_legacy_regex(status=400)",
+      "stderr_tail": ""
+    },
+    {
+      "case_id": "H6",
+      "category": "historical_cve",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "matched_tokens": [
+        "WITNESS_H6_BODYLIMIT_CHUNK_ARRAY_RETENTION"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_H6_BODYLIMIT_CHUNK_ARRAY_RETENTION']",
+      "stdout_tail": "WITNESS_H6_BODYLIMIT_CHUNK_ARRAY_RETENTION (1 clause(s) violated) src=third_party/hono/src/middleware/body-limit/index.ts details=clause2:bodyLimit_retained_individual_chunks(count=64)",
+      "stderr_tail": ""
+    },
+    {
+      "case_id": "H7",
+      "category": "historical_cve",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "matched_tokens": [
+        "WITNESS_H7_HEAD_BODY_LEAK_AND_METHOD_OVERRIDE"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_H7_HEAD_BODY_LEAK_AND_METHOD_OVERRIDE']",
+      "stdout_tail": "WITNESS_H7_HEAD_BODY_LEAK_AND_METHOD_OVERRIDE (2 clause(s) violated) src=third_party/hono/src/hono-base.ts details=clause1:HEAD_did_not_cancel_response_body_stream(canceled=false);clause2:methodOverride_overrode_HEAD_or_OPTIONS(deleteHit=true)",
+      "stderr_tail": ""
+    },
+    {
+      "case_id": "H8",
+      "category": "historical_cve",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "matched_tokens": [
+        "WITNESS_H8_COOKIE_B64_MALLEABILITY_AND_NONCE_XSS"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_H8_COOKIE_B64_MALLEABILITY_AND_NONCE_XSS']",
+      "stdout_tail": "WITNESS_H8_COOKIE_B64_MALLEABILITY_AND_NONCE_XSS (2 clause(s) violated) src=third_party/hono/src/utils/cookie.ts details=clause1:getSignedCookie_accepted_noncanonical_base64(got=alice);clause2:Suspense_rendered_unescaped_scriptNonce",
+      "stderr_tail": ""
+    },
+    {
+      "case_id": "M1",
+      "category": "mutant",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "matched_tokens": [
+        "WITNESS_M1_LINEAR_ROUTER_PROTO_PARAM_MUTANT"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_M1_LINEAR_ROUTER_PROTO_PARAM_MUTANT']",
+      "stdout_tail": "WITNESS_M1_LINEAR_ROUTER_PROTO_PARAM_MUTANT (1 clause(s) violated) src=third_party/hono/src/router/linear-router/router.ts details=clause1:LinearRouter_mutant_accepted_proto_param",
+      "stderr_tail": ""
+    },
+    {
+      "case_id": "M2",
+      "category": "mutant",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "matched_tokens": [
+        "WITNESS_M2_BODYLIMIT_CHUNKED_OVERFLOW_MUTANT"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_M2_BODYLIMIT_CHUNKED_OVERFLOW_MUTANT']",
+      "stdout_tail": "WITNESS_M2_BODYLIMIT_CHUNKED_OVERFLOW_MUTANT (1 clause(s) violated) src=third_party/hono/src/middleware/body-limit/index.ts details=clause1:bodyLimit_mutant_accepted_2048B_chunked_overflow(status=200)",
+      "stderr_tail": ""
+    }
+  ],
+  "gpu_vram_mib": 0,
+  "read_only": true,
+  "receipt_written": false,
+  "receipt_path": null,
+  "write_blocked_reason": null
+}

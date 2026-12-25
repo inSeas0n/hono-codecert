@@ -1,0 +1,19 @@
+{
+  "schema_version": "hono-parity-report-v1",
+  "upstream_repo": "https://github.com/honojs/hono",
+  "upstream_tag": "v5.0.5",
+  "upstream_commit": "10314ab3bf8d90105a520dda1090aebeafc322e8",
+  "loaded_hono_version": "5.0.5",
+  "origin_locked": true,
+  "bundled_upstream_file_count": 64,
+  "total_vectors": 160,
+  "checked_vectors": 160,
+  "matched_vectors": 160,
+  "mismatch_count": 0,
+  "uncaught_exceptions": 0,
+  "agreement_rate": 1,
+  "pearson_r": 1,
+  "max_abs_drift": 0,
+  "zero_day_embargo_triggered": false,
+  "mismatches": []
+}

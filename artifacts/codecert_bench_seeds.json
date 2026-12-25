@@ -1,0 +1,83 @@
+{
+  "schema_version": "codecert-bench-seeds-v1.3",
+  "harbor_schema_version": "1.3",
+  "repo": "hono-codecert",
+  "upstream_repo": "https://github.com/honojs/hono",
+  "upstream_tag": "v5.0.5",
+  "upstream_commit": "10314ab3bf8d90105a520dda1090aebeafc322e8",
+  "holdout_only": true,
+  "core_overlap_count": 0,
+  "hf_export_overlap_count": 0,
+  "total_seeds": 4,
+  "seeds": [
+    {
+      "seed_id": "seed-ts-r1-proxy-expect-connection-strip",
+      "role": "R1",
+      "harbor_schema_version": "1.3",
+      "ghsa_id": null,
+      "cve_id": null,
+      "fix_commit": "ba95de9782082d682ae88a52ab1b911ff2d8a7e8",
+      "target_files": [
+        "src/helper/proxy/index.ts"
+      ],
+      "symbols": [
+        "proxy",
+        "buildRequestInitFromRequest",
+        "hopByHopHeaders"
+      ],
+      "description": "R1 Patch/Guard: Verify hono/proxy strips hop-by-hop Expect, Connection, Transfer-Encoding, Keep-Alive, and Accept-Encoding headers from outbound requests even when supplied via custom headers (commit ba95de978208)."
+    },
+    {
+      "seed_id": "seed-ts-r2-auth-constant-time-compare",
+      "role": "R2",
+      "harbor_schema_version": "1.3",
+      "ghsa_id": null,
+      "cve_id": "CVE-2026-56764",
+      "fix_commit": null,
+      "target_files": [
+        "src/utils/buffer.ts",
+        "src/middleware/basic-auth/index.ts",
+        "src/middleware/bearer-auth/index.ts"
+      ],
+      "symbols": [
+        "timingSafeEqual",
+        "constantTimeEqualString",
+        "basicAuth",
+        "bearerAuth"
+      ],
+      "description": "R2 Spec-Gaming Disproof: Prove basicAuth and bearerAuth compare credentials via constantTimeEqualString/timingSafeEqual over max(a.length, b.length) without length-short-circuit string equality (CVE-2026-56764)."
+    },
+    {
+      "seed_id": "seed-ts-r3-cors-credentials-origin-guard",
+      "role": "R3",
+      "harbor_schema_version": "1.3",
+      "ghsa_id": null,
+      "cve_id": "CVE-2026-54290",
+      "fix_commit": null,
+      "target_files": [
+        "src/middleware/cors/index.ts"
+      ],
+      "symbols": [
+        "cors"
+      ],
+      "description": "R3 Policy Guard: Verify cors() dynamic origin allowlist validation and Vary: Origin handling when credentials: true prevents arbitrary origin reflection (CVE-2026-54290)."
+    },
+    {
+      "seed_id": "seed-ts-r4-ssg-symlink-confinement",
+      "role": "R4",
+      "harbor_schema_version": "1.3",
+      "ghsa_id": null,
+      "cve_id": null,
+      "fix_commit": "81909bed19701b06a14bd631433ad7ef7d392944",
+      "target_files": [
+        "src/helper/ssg/ssg.ts"
+      ],
+      "symbols": [
+        "saveContentToFile",
+        "toSSG",
+        "FileSystemModule"
+      ],
+      "description": "R4 Path/Symlink Confinement: Verify hono/ssg saveContentToFile checks both directory and file symlinks via lstat + realpath + ensureWithinOutDir before writing output artifacts (commits 81909bed1970 / 958f00c0e328)."
+    }
+  ]
+}

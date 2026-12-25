@@ -1,0 +1,17 @@
+{
+  "bug_id": "H8",
+  "category": "historical_cve",
+  "advisory_id": "commit:990fd654bdb0+aeb5e626edf4",
+  "ghsa_id": null,
+  "companion_advisory": null,
+  "fix_commit": "990fd654bdb09d7b5928a9102bf67f7facebdbe8",
+  "companion_commit": "aeb5e626edf458862f2eb9f18d6154406e5c5ca6",
+  "target_files": [
+    "src/utils/cookie.ts",
+    "src/jsx/streaming.ts"
+  ],
+  "patch": "patches/H8_revert.diff",
+  "patch_sha256": "f6e287d6c665b3c0b27e64f3cdf98520cfbced840b3f7ee8c07150ce463c97e7",
+  "witness_token": "WITNESS_H8_COOKIE_B64_MALLEABILITY_AND_NONCE_XSS",
+  "lean_disproof_theorem": "HonoCodeCert.BugInjection.Historical.H8.buggy_not_safe"
+}

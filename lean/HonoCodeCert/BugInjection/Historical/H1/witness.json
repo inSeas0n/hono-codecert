@@ -1,0 +1,18 @@
+{
+  "bug_id": "H1",
+  "category": "historical_cve",
+  "advisory_id": "GHSA-656w-x92q-369m",
+  "ghsa_id": "GHSA-656w-x92q-369m",
+  "companion_advisory": null,
+  "fix_commit": "d6e480481384a04ae2404a40243caebb5b2344ab",
+  "companion_commit": "9ead0de624652381b9d2ecb2826f645b3bae3970",
+  "target_files": [
+    "src/router/trie-router/node.ts",
+    "src/router/trie-router/router.ts",
+    "src/router/pattern-router/router.ts"
+  ],
+  "patch": "patches/H1_revert.diff",
+  "patch_sha256": "2031e34d6191cbbbbf10055a30624c96e7e0d931e562b35bdd872444b6affe22",
+  "witness_token": "WITNESS_H1_PROTO_METHOD_AND_PARAM_POLLUTION",
+  "lean_disproof_theorem": "HonoCodeCert.BugInjection.Historical.H1.buggy_not_safe"
+}

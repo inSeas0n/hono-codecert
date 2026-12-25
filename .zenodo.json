@@ -1,0 +1,53 @@
+{
+  "title": "HonoCodeCert: Pure-Init Lean 4.37.0 & Native Node TypeScript Real-Code Formal Verification Suite for honojs/hono (v5.0.5)",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-12-25",
+  "creators": [
+    {
+      "name": "Endres, Jordan D.",
+      "orcid": "0009-0007-1081-324X"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "description": "<p>Pure-<code>Init</code> Lean 4 (v4.37.0, 0 Mathlib, 0 <code>sorry</code>, 0 <code>native_decide</code>) real-code formal verification and non-vacuity <code>BugInjection/</code> disproof suite targeting <code>honojs/hono</code> pinned read-only at release tag <code>v5.0.5</code> (commit <code>10314ab3bf8d90105a520dda1090aebeafc322e8</code>, <code>MIT</code>, 0 <code>node_modules</code> inside <code>third_party/</code>). Consuming verbatim vendored <code>ConstellationCore v1.6.0</code> (DOI <code>10.5281/zenodo.25638756</code>) across 7/12 pillars (<code>BugCert</code>, <code>ByteSec</code>, <code>CertComb</code>, <code>CryptoPrim</code>, <code>PairwiseWitness</code>, <code>Protocol</code>, <code>WireJson</code>), <code>HonoCodeCert</code> formalizes eight live-verified 2026 security advisories and fixes (<code>H1</code>–<code>H8</code>) plus two structural mutants (<code>M1</code>–<code>M2</code>) across Router Boundary, Cross-Router/Static Confinement, Validator/BodyLimit Bounds, HTTP Semantics/Signed Cookies/JSX, and Compositional Safety.</p><p>Across 47 positive Pure-<code>Init</code> Lean modules under <code>lean/</code> (46 project-owned + 1 verbatim vendored <code>ConstellationCoreSingle.lean</code>, 92/92 Lake jobs), the campaign establishes <strong>103</strong> audited project-owned public theorems (<strong>94</strong> zero-axiom <code>[]</code>, <strong>9</strong> <code>[propext]</code>, 0 <code>Classical.choice</code>, 0 <code>Quot.sound</code>), <strong>52</strong> <code>#guard_msgs</code> axiom pins in <code>lean/Challenge.lean</code> replayed across <strong>5/5</strong> independent Lean 4 kernels (<code>con-leche</code>, <code>con-ron</code>, <code>lean-kernel-challenge</code>, <code>leanchecker-paranoid</code>, <code>nanoda_bin</code>), <strong>10/10</strong> lowercase failing negative controls under <code>lean/neg/</code>, <strong>160/160</strong> live origin-locked Node TypeScript parity vectors (<code>agreement_rate = 1.0</code>, <code>pearson_r = 1.0</code>, <code>max_abs_drift = 0.0</code>, 64 bundled Hono <code>.ts</code> files), and <strong>10/10</strong> isolated <code>TemporaryDirectory()</code> CVE-reintroduction kills (<code>live_repo_unchanged = true</code>). Anti-Goodhart Dual-TCB accounting places Tier-1 security specifications at <strong>1.0637%</strong> (64 / 6,017 project-owned code LOC; 1.4480% Lean+Python-only with exact 0-LOC delta vs. <code>rc trust-audit boundary</code>; 10,509 full-repo LOC including 4,492 excluded vendored canon LOC, 0.6090%).</p><p><strong>Attribution &amp; Non-Affiliation:</strong> Independent personal research by Jordan D. Endres (ORCID 0009-0007-1081-324X) with AI assistance from Gemini 4 Neon (XHigh); all Lean proofs, disproofs, negative controls, TypeScript parity checks, isolated CVE-reintroduction runs, and 5-kernel replays were independently machine-verified. Not affiliated with, endorsed by, or sponsored by the Hono project, Yusuke Wada, Cloudflare Inc., Google LLC, Google DeepMind, Alphabet Inc., or Springer Nature / Nature Portfolio. Code is licensed MIT, data/receipts CC0-1.0, and documentation CC-BY-4.0.</p>",
+  "keywords": [
+    "hono",
+    "TypeScript",
+    "Node.js",
+    "web router security",
+    "Lean 4",
+    "formal verification",
+    "bug injection",
+    "ConstellationCore",
+    "Palomar"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://jordanendres.com",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.25638756",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25631995",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25482278",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/honojs/hono",
+      "relation": "references",
+      "scheme": "url"
+    }
+  ]
+}

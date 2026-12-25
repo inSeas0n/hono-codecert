@@ -1,0 +1,30 @@
+diff --git a/src/hono-base.ts b/src/hono-base.ts
+--- a/src/hono-base.ts
++++ b/src/hono-base.ts
+@@ -346,12 +346,8 @@
+   ): Response | Promise<Response> {
+     // Handle HEAD method
+     if (method === 'HEAD') {
+-      return (async () => {
+-        const res = await this.#dispatch(request, executionCtx, env, 'GET')
+-        const headRes = new Response(null, res)
+-        res.body?.cancel().catch(() => {})
+-        return headRes
+-      })()
++      return (async () =>
++        new Response(null, await this.#dispatch(request, executionCtx, env, 'GET')))()
+     }
+ 
+     const path = this.getPath(request, { env })
+diff --git a/src/middleware/method-override/index.ts b/src/middleware/method-override/index.ts
+--- a/src/middleware/method-override/index.ts
++++ b/src/middleware/method-override/index.ts
+@@ -68,7 +68,7 @@
+  */
+ export const methodOverride = (options: MethodOverrideOptions): MiddlewareHandler =>
+   async function methodOverride(c, next) {
+-    if (/^(?:GET|HEAD|OPTIONS)$/.test(c.req.method)) {
++    if (c.req.method === 'GET') {
+       return await next()
+     }
+ 

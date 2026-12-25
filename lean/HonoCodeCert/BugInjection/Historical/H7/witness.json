@@ -1,0 +1,17 @@
+{
+  "bug_id": "H7",
+  "category": "historical_cve",
+  "advisory_id": "GHSA-mw99-gmf7-9h45",
+  "ghsa_id": "GHSA-mw99-gmf7-9h45",
+  "companion_advisory": null,
+  "fix_commit": "4da11eedbeb36d1609a72edbf7067c761da660e1",
+  "companion_commit": "7b23ea055eae567d6bbf1069c0e367c67aff86fa",
+  "target_files": [
+    "src/hono-base.ts",
+    "src/middleware/method-override/index.ts"
+  ],
+  "patch": "patches/H7_revert.diff",
+  "patch_sha256": "acda9415b79a495f887779e977f94dbdccc5c6960bec10bc9021ea1e479cc7b5",
+  "witness_token": "WITNESS_H7_HEAD_BODY_LEAK_AND_METHOD_OVERRIDE",
+  "lean_disproof_theorem": "HonoCodeCert.BugInjection.Historical.H7.buggy_not_safe"
+}

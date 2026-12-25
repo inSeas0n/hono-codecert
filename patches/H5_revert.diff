@@ -1,0 +1,15 @@
+diff --git a/src/validator/validator.ts b/src/validator/validator.ts
+--- a/src/validator/validator.ts
++++ b/src/validator/validator.ts
+@@ -57,7 +57,10 @@
+   target: keyof ValidationTargets
+ ): unknown | Promise<unknown> => {
+   const contentType = c.req.header('Content-Type')
+-  if ((target === 'json' || target === 'form') && getMediaType(contentType).includes(',')) {
++  if (
++    (target === 'json' || target === 'form') &&
++    /,(?=(?:[^"]*"[^"]*")*[^"]*$)/.test(contentType ?? '')
++  ) {
+     throw new HTTPException(400, { message: 'Invalid Content-Type' })
+   }
+ 

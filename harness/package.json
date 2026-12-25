@@ -1,0 +1,18 @@
+{
+  "name": "hono-codecert-harness",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Origin-locked Native Node 26 + esbuild TypeScript verification harness for HonoCodeCert (honojs/hono v5.0.5)",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "parity": "node test_parity.ts",
+    "witness": "node run_witness.ts"
+  },
+  "dependencies": {
+    "esbuild": "0.28.0"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
+}

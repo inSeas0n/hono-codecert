@@ -1,0 +1,16 @@
+diff --git a/src/middleware/body-limit/index.ts b/src/middleware/body-limit/index.ts
+--- a/src/middleware/body-limit/index.ts
++++ b/src/middleware/body-limit/index.ts
+@@ -89,11 +89,8 @@
+       }
+       const offset = size
+       size += value.length
+-      if (size > maxSize) {
+-        return onError(c)
+-      }
+       if (size > buffer.length) {
+-        const grown = new Uint8Array(Math.min(maxSize, Math.max(size, buffer.length * 2)))
++        const grown = new Uint8Array(Math.max(size, buffer.length * 2))
+         grown.set(buffer.subarray(0, offset))
+         buffer = grown
+       }

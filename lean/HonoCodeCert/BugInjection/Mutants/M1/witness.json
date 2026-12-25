@@ -1,0 +1,16 @@
+{
+  "bug_id": "M1",
+  "category": "mutant",
+  "advisory_id": "MUTANT-M1-LINEAR-PROTO-PARAM",
+  "ghsa_id": null,
+  "companion_advisory": null,
+  "fix_commit": "9ead0de624652381b9d2ecb2826f645b3bae3970",
+  "companion_commit": null,
+  "target_files": [
+    "src/router/linear-router/router.ts"
+  ],
+  "patch": "patches/M1_revert.diff",
+  "patch_sha256": "fa0f451420292edc0caffafa6829af7ae1891da71529d106dec821010e464c9d",
+  "witness_token": "WITNESS_M1_LINEAR_ROUTER_PROTO_PARAM_MUTANT",
+  "lean_disproof_theorem": "HonoCodeCert.BugInjection.Mutants.M1.buggy_not_safe"
+}

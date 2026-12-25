@@ -1,0 +1,22 @@
+{
+  "schema_version": "hono-live-audit-v1",
+  "ok": true,
+  "ghsa_patched_verified": true,
+  "checks_total": 160,
+  "checks_passed": 160,
+  "upstream_repo": "https://github.com/honojs/hono",
+  "upstream_tag": "v5.0.5",
+  "upstream_tag_object_sha": "7069a8a5248f9f3e259c52bf71acead0a9a63a4a",
+  "upstream_commit": "10314ab3bf8d90105a520dda1090aebeafc322e8",
+  "loaded_hono_version": "5.0.5",
+  "origin_locked": true,
+  "total_vectors": 160,
+  "matched_vectors": 160,
+  "agreement_rate": 1,
+  "pearson_r": 1,
+  "max_abs_drift": 0,
+  "unpatched_defects_found": 0,
+  "auto_embargo_latched": false,
+  "zero_day_embargo_triggered": false,
+  "status": "CLEAR_PUBLIC_PATCHED_UPSTREAM"
+}

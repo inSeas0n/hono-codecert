@@ -1,0 +1,55 @@
+diff --git a/src/utils/url.ts b/src/utils/url.ts
+--- a/src/utils/url.ts
++++ b/src/utils/url.ts
+@@ -63,11 +63,9 @@
+     if (!patternCache[cacheKey]) {
+       if (match[2]) {
+         patternCache[cacheKey] =
+-          next === ''
+-            ? [cacheKey, match[1], new RegExp(`^(?:${match[2]})(?=/$)`)]
+-            : next && next[0] !== ':' && next[0] !== '*'
+-              ? [cacheKey, match[1], new RegExp(`^(?:${match[2]})(?=/${next})`)]
+-              : [label, match[1], new RegExp(`^(?:${match[2]})$`)]
++          next && next[0] !== ':' && next[0] !== '*'
++            ? [cacheKey, match[1], new RegExp(`^(?:${match[2]})(?=/${next})`)]
++            : [label, match[1], new RegExp(`^(?:${match[2]})$`)]
+       } else {
+         patternCache[cacheKey] = [label, match[1], true]
+       }
+diff --git a/src/router/trie-router/node.ts b/src/router/trie-router/node.ts
+--- a/src/router/trie-router/node.ts
++++ b/src/router/trie-router/node.ts
+@@ -129,14 +129,11 @@
+               this.#pushHandlerSets(handlerSets, child, method, node.#params)
+               // A standalone `*` consumes at least one character before another segment
+               // can follow it; one with a prefix may consume none.
+-              if (pattern !== '*' || part !== '') {
+-                // '/x*/*' => match '/x', '/a/*/*' => match '/a/b'
+-                if (isLast && child.#children['*']) {
+-                  this.#pushHandlerSets(handlerSets, child.#children['*'], method, node.#params)
+-                }
+-                child.#params = params
+-                tempNodes.push(child)
+-              }
++              if (isLast && child.#children['*']) {
++                this.#pushHandlerSets(handlerSets, child.#children['*'], method, node.#params)
++              }
++              child.#params = params
++              tempNodes.push(child)
+             }
+             continue
+           }
+diff --git a/src/router/linear-router/router.ts b/src/router/linear-router/router.ts
+--- a/src/router/linear-router/router.ts
++++ b/src/router/linear-router/router.ts
+@@ -128,9 +128,7 @@
+                     ? `(?=${next})`
+                     : hasStar
+                       ? '(?=/|$)'
+-                      : next
+-                        ? '(?=/)'
+-                        : '$'
++                      : ''
+                 const pattern = `(?:${name.slice(openBracePos + 1, -1)})${lookahead}`
+                 const restPath = path.slice(pos + 1)
+                 const regexp = new RegExp(pattern, 'd')

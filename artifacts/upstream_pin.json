@@ -1,0 +1,120 @@
+{
+  "schema_version": "hono-upstream-pin-v1",
+  "upstream_repo": "https://github.com/honojs/hono",
+  "upstream_tag": "v5.0.5",
+  "upstream_tag_object_sha": "7069a8a5248f9f3e259c52bf71acead0a9a63a4a",
+  "upstream_commit": "10314ab3bf8d90105a520dda1090aebeafc322e8",
+  "license": "MIT",
+  "zero_node_modules_in_third_party": true,
+  "pinned_file_count": 27,
+  "files": {
+    "package.json": {
+      "bytes_lf": 12563,
+      "sha256": "063dbcb5afe49c266e0007a6c878230c69c07f74a27e60233d5cf1bd140dfe58"
+    },
+    "src/hono.ts": {
+      "bytes_lf": 1062,
+      "sha256": "28317c8a40c83cc89a80f268bd4dad18cd423f4704b621dda272292a10f63e77"
+    },
+    "src/hono-base.ts": {
+      "bytes_lf": 13817,
+      "sha256": "11e61c9983e8760411ddd3d241a53679a62da2a84a14084b9ee981d91ee87ef6"
+    },
+    "src/router/utils.ts": {
+      "bytes_lf": 1533,
+      "sha256": "6c560abb1067b6bd263500ae9967de31a81681278f626f0008d785fbe3850683"
+    },
+    "src/router/trie-router/node.ts": {
+      "bytes_lf": 7385,
+      "sha256": "1628063d82a32cafdf5e059c320a0860632030e4cbbac1cc81b452d2aeaa36ed"
+    },
+    "src/router/trie-router/router.ts": {
+      "bytes_lf": 667,
+      "sha256": "067f14a3f0edb61cdfd0280be92f3ecf32401f7f3311851e317b7fadbaa7bd54"
+    },
+    "src/router/linear-router/router.ts": {
+      "bytes_lf": 7014,
+      "sha256": "f978205116b6714b9348d23e1c03ef76d3db4723c4529045fd11b626afad0010"
+    },
+    "src/router/pattern-router/router.ts": {
+      "bytes_lf": 2386,
+      "sha256": "d526134f9f1af4fa93fa2931e341ddfc0786317fc9df2b02da74ab641c0815c7"
+    },
+    "src/utils/url.ts": {
+      "bytes_lf": 9194,
+      "sha256": "4b36470ae3380055f1b5ed4444abb872bb911dd13a5941ae9fa9d500b77d1dff"
+    },
+    "src/utils/mount.ts": {
+      "bytes_lf": 3921,
+      "sha256": "9f05ae102ac73e8c6615433dd9b4b22517878bce11e10304856ed5878b8bd174"
+    },
+    "src/middleware/mount/index.ts": {
+      "bytes_lf": 3595,
+      "sha256": "fe1571f9410af76cc65ea4e8a37ccebb6d468da93415af26bc766202746ebef6"
+    },
+    "src/middleware/serve-static/index.ts": {
+      "bytes_lf": 4260,
+      "sha256": "4229cb9521ef8690d439206c0b5c57c0a7d5d1b0f7c134f909ac917c74da7ae1"
+    },
+    "src/middleware/serve-static/path.ts": {
+      "bytes_lf": 775,
+      "sha256": "0bff510a134272f57c0f09eb9dc842a99331240770065ea2f9bcc6000c095739"
+    },
+    "src/validator/validator.ts": {
+      "bytes_lf": 6529,
+      "sha256": "268789fda72db688ecc30f7758564eb54cbaac993873831cc62d77db0bfd0919"
+    },
+    "src/middleware/body-limit/index.ts": {
+      "bytes_lf": 3203,
+      "sha256": "2f5837ccba8eea4a451a8725716f53412bb47ebc17d127013e81c3b0154e96c6"
+    },
+    "src/middleware/method-override/index.ts": {
+      "bytes_lf": 5754,
+      "sha256": "d9d477ae58f1349eca3d3bf5098322062b9f546996de84af69c133a369814a54"
+    },
+    "src/helper/cookie/index.ts": {
+      "bytes_lf": 4325,
+      "sha256": "04e1ca7069d34e4fb495da524e43f1ac809f78c836bbdb4f58dcdd2f482942e0"
+    },
+    "src/utils/cookie.ts": {
+      "bytes_lf": 9601,
+      "sha256": "d80314dca9df3dc74b5b58a684be62b27aff87af76fae7b74cb7ca7b7ad687fd"
+    },
+    "src/jsx/streaming.ts": {
+      "bytes_lf": 7623,
+      "sha256": "4879c74ecec99b260cd24c724a63f9032f84163430a5ac8f2144420d256b4710"
+    },
+    "src/jsx/components.ts": {
+      "bytes_lf": 9268,
+      "sha256": "421e01a027e690adf469375acdb9065fe6b1ac35c415b2cae25a488cfad3dca5"
+    },
+    "src/jsx/dom/server.ts": {
+      "bytes_lf": 2325,
+      "sha256": "b67e238121bc4935061bc0da59418319e46c1e3a1601e11e96e55975659e83d2"
+    },
+    "src/helper/proxy/index.ts": {
+      "bytes_lf": 6516,
+      "sha256": "e35b45f61e4ae004c7040d80864746b71d8077148c4ae85bd48f7bc1aeb7eae9"
+    },
+    "src/utils/buffer.ts": {
+      "bytes_lf": 1998,
+      "sha256": "ac73c1a71c74c2ea28fd151df650fb9ec345bd8f89d66b430bedeab517258fb0"
+    },
+    "src/middleware/basic-auth/index.ts": {
+      "bytes_lf": 5381,
+      "sha256": "d602b33b4a3e2f25fada04066212b57aff121afafb5735045430bf893541d1ba"
+    },
+    "src/middleware/bearer-auth/index.ts": {
+      "bytes_lf": 8497,
+      "sha256": "b8f4bf5810804649efc898a63f81517e36edf64366ab1fa67e4613e843e4b2a3"
+    },
+    "src/middleware/cors/index.ts": {
+      "bytes_lf": 5395,
+      "sha256": "8709bcca879c883525902892d9e5042737dc21ca96a052fc6eced78e7ce74428"
+    },
+    "src/helper/ssg/ssg.ts": {
+      "bytes_lf": 14550,
+      "sha256": "0e5d82c302f8a7ff1b7c6a0749f3963b7f9ca4f831132181fcb79328091728ab"
+    }
+  }
+}

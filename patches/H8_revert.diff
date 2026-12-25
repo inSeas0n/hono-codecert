@@ -1,0 +1,30 @@
+diff --git a/src/utils/cookie.ts b/src/utils/cookie.ts
+--- a/src/utils/cookie.ts
++++ b/src/utils/cookie.ts
+@@ -66,9 +66,6 @@
+ ): Promise<boolean> => {
+   try {
+     const signatureBinStr = atob(base64Signature)
+-    if (btoa(signatureBinStr) !== base64Signature) {
+-      return false
+-    }
+     const signature = new Uint8Array(signatureBinStr.length)
+     for (let i = 0, len = signatureBinStr.length; i < len; i++) {
+       signature[i] = signatureBinStr.charCodeAt(i)
+diff --git a/src/jsx/streaming.ts b/src/jsx/streaming.ts
+--- a/src/jsx/streaming.ts
++++ b/src/jsx/streaming.ts
+@@ -56,12 +56,7 @@
+     children = [children]
+   }
+ 
+-  let nonce = useContext(StreamingContext)?.scriptNonce
+-  if (nonce) {
+-    const buffer: [string] = ['']
+-    escapeToBuffer(nonce, buffer)
+-    nonce = buffer[0]
+-  }
++  const nonce = useContext(StreamingContext)?.scriptNonce
+ 
+   let resArray: HtmlEscapedString[] | Promise<HtmlEscapedString[]>[] = []
+ 

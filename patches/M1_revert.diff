@@ -1,0 +1,13 @@
+diff --git a/src/router/linear-router/router.ts b/src/router/linear-router/router.ts
+--- a/src/router/linear-router/router.ts
++++ b/src/router/linear-router/router.ts
+@@ -13,9 +13,6 @@
+   #routes: [string, string, T][] = []
+ 
+   add(method: string, path: string, handler: T) {
+-    if (hasProtoParam(path)) {
+-      throw new UnsupportedPathError(path)
+-    }
+     const starIndex = path.indexOf('*')
+     if (
+       starIndex !== -1 &&

@@ -1,0 +1,22 @@
+[project]
+name = "hono-codecert"
+version = "1.0.0"
+description = "Pure-Init Lean 4.37.0 & Native Node TypeScript Real-Code Formal Verification Suite for honojs/hono (v5.0.5)"
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [
+  { name = "Jordan D. Endres", email = "jdendres93@gmail.com" },
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "UP", "B"]
+ignore = ["E501"]

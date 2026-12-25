@@ -1,0 +1,10 @@
+.lake/
+lean/.lake/
+/third_party/
+/harness/node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.venv/
+*.tmp

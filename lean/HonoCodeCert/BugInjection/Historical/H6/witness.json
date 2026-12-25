@@ -1,0 +1,16 @@
+{
+  "bug_id": "H6",
+  "category": "historical_cve",
+  "advisory_id": "GHSA-39q9-qp46-w8xg",
+  "ghsa_id": "GHSA-39q9-qp46-w8xg",
+  "companion_advisory": null,
+  "fix_commit": "9aeb45b40a9b600399e977eabc076d82df43cc92",
+  "companion_commit": null,
+  "target_files": [
+    "src/middleware/body-limit/index.ts"
+  ],
+  "patch": "patches/H6_revert.diff",
+  "patch_sha256": "aa00bef512a5d38392c61d7724e366319e19782899287091898ceb647dc821e2",
+  "witness_token": "WITNESS_H6_BODYLIMIT_CHUNK_ARRAY_RETENTION",
+  "lean_disproof_theorem": "HonoCodeCert.BugInjection.Historical.H6.buggy_not_safe"
+}

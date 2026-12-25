@@ -1,0 +1,52 @@
+diff --git a/src/router/trie-router/node.ts b/src/router/trie-router/node.ts
+--- a/src/router/trie-router/node.ts
++++ b/src/router/trie-router/node.ts
+@@ -50,13 +50,13 @@
+       }
+     }
+ 
+-    const methodMap: Record<string, HandlerSet<T>> = createNullObject()
+-    methodMap[method] = {
+-      handler,
+-      possibleKeys: [...possibleKeys],
+-      score: ++order,
+-    }
+-    curNode.#methods.push(methodMap)
++    curNode.#methods.push({
++      [method]: {
++        handler,
++        possibleKeys: [...possibleKeys],
++        score: ++order,
++      },
++    })
+   }
+ 
+   #pushHandlerSets(
+diff --git a/src/router/trie-router/router.ts b/src/router/trie-router/router.ts
+--- a/src/router/trie-router/router.ts
++++ b/src/router/trie-router/router.ts
+@@ -8,9 +8,6 @@
+   #node: Node<T> = new Node()
+ 
+   add(method: string, path: string, handler: T) {
+-    if (hasProtoParam(path)) {
+-      throw new UnsupportedPathError(path)
+-    }
+     for (const result of checkOptionalParameter(path) || [path]) {
+       this.#node.insert(method, result, handler)
+     }
+diff --git a/src/router/pattern-router/router.ts b/src/router/pattern-router/router.ts
+--- a/src/router/pattern-router/router.ts
++++ b/src/router/pattern-router/router.ts
+@@ -37,10 +37,7 @@
+       path.match(/\/?(:\w+(?:{(?:(?:{[\d,]+})|[^}])+})?)|\/?[^\/\?]+|\/(?=\/)/g) || []
+     ).map((part) => {
+       const match = part.match(/^\/:([^{]+)(?:{(.*)})?/)
+-      if (
+-        match?.[2] &&
+-        (match[2].startsWith('^') || /^(?:\\.|[^\\])*?(?:\\[1-9k]|\(\?<[^=!])/.test(match[2]))
+-      ) {
++      if (match?.[2] && match[2].startsWith('^')) {
+         throw new UnsupportedPathError(routePath)
+       }
+       return match

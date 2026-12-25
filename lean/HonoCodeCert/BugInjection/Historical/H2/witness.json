@@ -1,0 +1,18 @@
+{
+  "bug_id": "H2",
+  "category": "historical_cve",
+  "advisory_id": "GHSA-35wx-x9pq-979x",
+  "ghsa_id": "GHSA-35wx-x9pq-979x",
+  "companion_advisory": "GHSA-mhwf-w6q6-q58w",
+  "fix_commit": "19069e711d0411a36595526234ad1c57a3f9b00d",
+  "companion_commit": "b982c0292eefe44e1c898acc3952ec5bb80a30f4",
+  "target_files": [
+    "src/utils/url.ts",
+    "src/middleware/mount/index.ts",
+    "src/utils/mount.ts"
+  ],
+  "patch": "patches/H2_revert.diff",
+  "patch_sha256": "f0d609e0307264df2ce120f0655e8b2d0ada44d84bb652fde16ad5be0660742b",
+  "witness_token": "WITNESS_H2_MOUNT_AND_GETPATH_PREFIX_BYPASS",
+  "lean_disproof_theorem": "HonoCodeCert.BugInjection.Historical.H2.buggy_not_safe"
+}

@@ -1,0 +1,310 @@
+{
+  "schema_version": "rc-cve-reintro-spec-v1",
+  "repo": "hono-codecert",
+  "upstream_repo": "https://github.com/honojs/hono",
+  "upstream_tag": "v5.0.5",
+  "upstream_commit": "10314ab3bf8d90105a520dda1090aebeafc322e8",
+  "copy_ignore": [
+    ".lake",
+    "node_modules",
+    ".git",
+    "__pycache__",
+    ".pytest_cache",
+    ".ruff_cache",
+    "benchmarks",
+    "perf-measures",
+    "runtime-tests",
+    "docs"
+  ],
+  "total_cases": 10,
+  "cases": [
+    {
+      "case_id": "H1",
+      "category": "historical_cve",
+      "advisory_id": "GHSA-656w-x92q-369m",
+      "ghsa_id": "GHSA-656w-x92q-369m",
+      "companion_advisory": null,
+      "fix_commit": "d6e480481384a04ae2404a40243caebb5b2344ab",
+      "companion_commit": "9ead0de624652381b9d2ecb2826f645b3bae3970",
+      "target_files": [
+        "src/router/trie-router/node.ts",
+        "src/router/trie-router/router.ts",
+        "src/router/pattern-router/router.ts"
+      ],
+      "patch": "patches/H1_revert.diff",
+      "patch_cwd": "third_party/hono",
+      "patch_sha256": "2031e34d6191cbbbbf10055a30624c96e7e0d931e562b35bdd872444b6affe22",
+      "verifier_cmd": [
+        "python",
+        "-B",
+        "scripts/run_ts_witness.py",
+        "--case",
+        "H1"
+      ],
+      "verifier_cwd": ".",
+      "expected_tokens": [
+        "WITNESS_H1_PROTO_METHOD_AND_PARAM_POLLUTION"
+      ],
+      "lean_disproof_theorem": "HonoCodeCert.BugInjection.Historical.H1.buggy_not_safe",
+      "summary": "TrieRouter __proto__ HTTP method Object.prototype pollution, :__proto__ param, and regex backreferences."
+    },
+    {
+      "case_id": "H2",
+      "category": "historical_cve",
+      "advisory_id": "GHSA-35wx-x9pq-979x",
+      "ghsa_id": "GHSA-35wx-x9pq-979x",
+      "companion_advisory": "GHSA-mhwf-w6q6-q58w",
+      "fix_commit": "19069e711d0411a36595526234ad1c57a3f9b00d",
+      "companion_commit": "b982c0292eefe44e1c898acc3952ec5bb80a30f4",
+      "target_files": [
+        "src/utils/url.ts",
+        "src/middleware/mount/index.ts",
+        "src/utils/mount.ts"
+      ],
+      "patch": "patches/H2_revert.diff",
+      "patch_cwd": "third_party/hono",
+      "patch_sha256": "f0d609e0307264df2ce120f0655e8b2d0ada44d84bb652fde16ad5be0660742b",
+      "verifier_cmd": [
+        "python",
+        "-B",
+        "scripts/run_ts_witness.py",
+        "--case",
+        "H2"
+      ],
+      "verifier_cwd": ".",
+      "expected_tokens": [
+        "WITNESS_H2_MOUNT_AND_GETPATH_PREFIX_BYPASS"
+      ],
+      "lean_disproof_theorem": "HonoCodeCert.BugInjection.Historical.H2.buggy_not_safe",
+      "summary": "mount() trailing /* prefix escape and getPath() dropping first segment on scheme-less URLs."
+    },
+    {
+      "case_id": "H3",
+      "category": "historical_cve",
+      "advisory_id": "GHSA-4g8q-x826-x59j",
+      "ghsa_id": "GHSA-4g8q-x826-x59j",
+      "companion_advisory": "GHSA-w7f3-43qv-6mx9",
+      "fix_commit": "05239fd2e7e457281601164603ae5454541b5de7",
+      "companion_commit": "79bd2775db214be949e258783caed80ac1e11d06",
+      "target_files": [
+        "src/utils/url.ts",
+        "src/router/trie-router/node.ts",
+        "src/router/linear-router/router.ts"
+      ],
+      "patch": "patches/H3_revert.diff",
+      "patch_cwd": "third_party/hono",
+      "patch_sha256": "93c65cac4473797130a93fa54afe73bd577bcdc40be0264cdcc7bcb60912dfb7",
+      "verifier_cmd": [
+        "python",
+        "-B",
+        "scripts/run_ts_witness.py",
+        "--case",
+        "H3"
+      ],
+      "verifier_cwd": ".",
+      "expected_tokens": [
+        "WITNESS_H3_ROUTER_MATCH_MISMATCH_BYPASS"
+      ],
+      "lean_disproof_theorem": "HonoCodeCert.BugInjection.Historical.H3.buggy_not_safe",
+      "summary": "TrieRouter constrained-param trailing-slash miss, empty middle-wildcard match, and LinearRouter shorter match."
+    },
+    {
+      "case_id": "H4",
+      "category": "historical_cve",
+      "advisory_id": "GHSA-74fm-fwc7-3fwp",
+      "ghsa_id": "GHSA-74fm-fwc7-3fwp",
+      "companion_advisory": null,
+      "fix_commit": "c7ff08f13b9c6cc8de72f65d0a65e4b3beb1c5dd",
+      "companion_commit": "e15d4f63d2335a62be249f9e5c315047ff5ac5dc",
+      "target_files": [
+        "src/middleware/serve-static/index.ts"
+      ],
+      "patch": "patches/H4_revert.diff",
+      "patch_cwd": "third_party/hono",
+      "patch_sha256": "1c890a230d9b9fbd132ed3d4afed112887da5364514fde3e04a39ec15e32b02e",
+      "verifier_cmd": [
+        "python",
+        "-B",
+        "scripts/run_ts_witness.py",
+        "--case",
+        "H4"
+      ],
+      "verifier_cwd": ".",
+      "expected_tokens": [
+        "WITNESS_H4_SERVESTATIC_DOUBLE_DECODE_TRAVERSAL"
+      ],
+      "lean_disproof_theorem": "HonoCodeCert.BugInjection.Historical.H4.buggy_not_safe",
+      "summary": "serveStatic double-decoding under allowPercentInPath and unchecked rewriteRequestPath traversal."
+    },
+    {
+      "case_id": "H5",
+      "category": "historical_cve",
+      "advisory_id": "GHSA-fp85-3h2p-83r3",
+      "ghsa_id": "GHSA-fp85-3h2p-83r3",
+      "companion_advisory": "GHSA-j3r2-rrfw-mq2r",
+      "fix_commit": "6a158d4844f42e14c3fce2e6aff4ea10f0de4cf7",
+      "companion_commit": "dd26925bd633b32a93ef6bb194e5fa89e5b8244e",
+      "target_files": [
+        "src/validator/validator.ts"
+      ],
+      "patch": "patches/H5_revert.diff",
+      "patch_cwd": "third_party/hono",
+      "patch_sha256": "662ce52e9a34566c3d1169217fc10e4e4e15b68a81a5d464758954ede8289485",
+      "verifier_cmd": [
+        "python",
+        "-B",
+        "scripts/run_ts_witness.py",
+        "--case",
+        "H5"
+      ],
+      "verifier_cwd": ".",
+      "expected_tokens": [
+        "WITNESS_H5_VALIDATOR_MULTI_MEDIA_BYPASS"
+      ],
+      "lean_disproof_theorem": "HonoCodeCert.BugInjection.Historical.H5.buggy_not_safe",
+      "summary": "validator() pre-v5.0.5 (v5.0.3) full-header quoted-comma regex backtracking & parameter comma misparse (GHSA-fp85-3h2p-83r3; Lean also proves GHSA-j3r2 multi-media-type rejection)."
+    },
+    {
+      "case_id": "H6",
+      "category": "historical_cve",
+      "advisory_id": "GHSA-39q9-qp46-w8xg",
+      "ghsa_id": "GHSA-39q9-qp46-w8xg",
+      "companion_advisory": null,
+      "fix_commit": "9aeb45b40a9b600399e977eabc076d82df43cc92",
+      "companion_commit": null,
+      "target_files": [
+        "src/middleware/body-limit/index.ts"
+      ],
+      "patch": "patches/H6_revert.diff",
+      "patch_cwd": "third_party/hono",
+      "patch_sha256": "aa00bef512a5d38392c61d7724e366319e19782899287091898ceb647dc821e2",
+      "verifier_cmd": [
+        "python",
+        "-B",
+        "scripts/run_ts_witness.py",
+        "--case",
+        "H6"
+      ],
+      "verifier_cwd": ".",
+      "expected_tokens": [
+        "WITNESS_H6_BODYLIMIT_CHUNK_ARRAY_RETENTION"
+      ],
+      "lean_disproof_theorem": "HonoCodeCert.BugInjection.Historical.H6.buggy_not_safe",
+      "summary": "bodyLimit() retaining every transfer chunk array in memory on tiny chunk streams."
+    },
+    {
+      "case_id": "H7",
+      "category": "historical_cve",
+      "advisory_id": "GHSA-mw99-gmf7-9h45",
+      "ghsa_id": "GHSA-mw99-gmf7-9h45",
+      "companion_advisory": null,
+      "fix_commit": "4da11eedbeb36d1609a72edbf7067c761da660e1",
+      "companion_commit": "7b23ea055eae567d6bbf1069c0e367c67aff86fa",
+      "target_files": [
+        "src/hono-base.ts",
+        "src/middleware/method-override/index.ts"
+      ],
+      "patch": "patches/H7_revert.diff",
+      "patch_cwd": "third_party/hono",
+      "patch_sha256": "acda9415b79a495f887779e977f94dbdccc5c6960bec10bc9021ea1e479cc7b5",
+      "verifier_cmd": [
+        "python",
+        "-B",
+        "scripts/run_ts_witness.py",
+        "--case",
+        "H7"
+      ],
+      "verifier_cwd": ".",
+      "expected_tokens": [
+        "WITNESS_H7_HEAD_BODY_LEAK_AND_METHOD_OVERRIDE"
+      ],
+      "lean_disproof_theorem": "HonoCodeCert.BugInjection.Historical.H7.buggy_not_safe",
+      "summary": "Hono leaking uncancelled GET response stream on HEAD and methodOverride overriding HEAD/OPTIONS."
+    },
+    {
+      "case_id": "H8",
+      "category": "historical_cve",
+      "advisory_id": "commit:990fd654bdb0+aeb5e626edf4",
+      "ghsa_id": null,
+      "companion_advisory": null,
+      "fix_commit": "990fd654bdb09d7b5928a9102bf67f7facebdbe8",
+      "companion_commit": "aeb5e626edf458862f2eb9f18d6154406e5c5ca6",
+      "target_files": [
+        "src/utils/cookie.ts",
+        "src/jsx/streaming.ts"
+      ],
+      "patch": "patches/H8_revert.diff",
+      "patch_cwd": "third_party/hono",
+      "patch_sha256": "f6e287d6c665b3c0b27e64f3cdf98520cfbced840b3f7ee8c07150ce463c97e7",
+      "verifier_cmd": [
+        "python",
+        "-B",
+        "scripts/run_ts_witness.py",
+        "--case",
+        "H8"
+      ],
+      "verifier_cwd": ".",
+      "expected_tokens": [
+        "WITNESS_H8_COOKIE_B64_MALLEABILITY_AND_NONCE_XSS"
+      ],
+      "lean_disproof_theorem": "HonoCodeCert.BugInjection.Historical.H8.buggy_not_safe",
+      "summary": "Signed cookie non-canonical Base64 signature malleability and unescaped JSX scriptNonce injection."
+    },
+    {
+      "case_id": "M1",
+      "category": "mutant",
+      "advisory_id": "MUTANT-M1-LINEAR-PROTO-PARAM",
+      "ghsa_id": null,
+      "companion_advisory": null,
+      "fix_commit": "9ead0de624652381b9d2ecb2826f645b3bae3970",
+      "companion_commit": null,
+      "target_files": [
+        "src/router/linear-router/router.ts"
+      ],
+      "patch": "patches/M1_revert.diff",
+      "patch_cwd": "third_party/hono",
+      "patch_sha256": "fa0f451420292edc0caffafa6829af7ae1891da71529d106dec821010e464c9d",
+      "verifier_cmd": [
+        "python",
+        "-B",
+        "scripts/run_ts_witness.py",
+        "--case",
+        "M1"
+      ],
+      "verifier_cwd": ".",
+      "expected_tokens": [
+        "WITNESS_M1_LINEAR_ROUTER_PROTO_PARAM_MUTANT"
+      ],
+      "lean_disproof_theorem": "HonoCodeCert.BugInjection.Mutants.M1.buggy_not_safe",
+      "summary": "Structural mutant removing hasProtoParam guard in LinearRouter.add()."
+    },
+    {
+      "case_id": "M2",
+      "category": "mutant",
+      "advisory_id": "MUTANT-M2-BODYLIMIT-CHUNKED-OVERFLOW",
+      "ghsa_id": null,
+      "companion_advisory": null,
+      "fix_commit": "9aeb45b40a9b600399e977eabc076d82df43cc92",
+      "companion_commit": null,
+      "target_files": [
+        "src/middleware/body-limit/index.ts"
+      ],
+      "patch": "patches/M2_revert.diff",
+      "patch_cwd": "third_party/hono",
+      "patch_sha256": "53f933e3243d71c178427a9759b439fc2c3a5edf94810aeaddaa0d574ae18a11",
+      "verifier_cmd": [
+        "python",
+        "-B",
+        "scripts/run_ts_witness.py",
+        "--case",
+        "M2"
+      ],
+      "verifier_cwd": ".",
+      "expected_tokens": [
+        "WITNESS_M2_BODYLIMIT_CHUNKED_OVERFLOW_MUTANT"
+      ],
+      "lean_disproof_theorem": "HonoCodeCert.BugInjection.Mutants.M2.buggy_not_safe",
+      "summary": "Structural mutant omitting streaming chunk size > maxSize guard when Content-Length is absent."
+    }
+  ]
+}

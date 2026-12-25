@@ -1,0 +1,16 @@
+{
+  "bug_id": "H5",
+  "category": "historical_cve",
+  "advisory_id": "GHSA-fp85-3h2p-83r3",
+  "ghsa_id": "GHSA-fp85-3h2p-83r3",
+  "companion_advisory": "GHSA-j3r2-rrfw-mq2r",
+  "fix_commit": "6a158d4844f42e14c3fce2e6aff4ea10f0de4cf7",
+  "companion_commit": "dd26925bd633b32a93ef6bb194e5fa89e5b8244e",
+  "target_files": [
+    "src/validator/validator.ts"
+  ],
+  "patch": "patches/H5_revert.diff",
+  "patch_sha256": "662ce52e9a34566c3d1169217fc10e4e4e15b68a81a5d464758954ede8289485",
+  "witness_token": "WITNESS_H5_VALIDATOR_MULTI_MEDIA_BYPASS",
+  "lean_disproof_theorem": "HonoCodeCert.BugInjection.Historical.H5.buggy_not_safe"
+}

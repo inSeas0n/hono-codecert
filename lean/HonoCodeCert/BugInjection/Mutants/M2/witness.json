@@ -1,0 +1,16 @@
+{
+  "bug_id": "M2",
+  "category": "mutant",
+  "advisory_id": "MUTANT-M2-BODYLIMIT-CHUNKED-OVERFLOW",
+  "ghsa_id": null,
+  "companion_advisory": null,
+  "fix_commit": "9aeb45b40a9b600399e977eabc076d82df43cc92",
+  "companion_commit": null,
+  "target_files": [
+    "src/middleware/body-limit/index.ts"
+  ],
+  "patch": "patches/M2_revert.diff",
+  "patch_sha256": "53f933e3243d71c178427a9759b439fc2c3a5edf94810aeaddaa0d574ae18a11",
+  "witness_token": "WITNESS_M2_BODYLIMIT_CHUNKED_OVERFLOW_MUTANT",
+  "lean_disproof_theorem": "HonoCodeCert.BugInjection.Mutants.M2.buggy_not_safe"
+}

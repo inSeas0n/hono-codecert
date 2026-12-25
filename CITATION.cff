@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use HonoCodeCert or its BugInjection disproof and origin-locked TypeScript parity suite, please cite it as below."
+type: software
+title: "HonoCodeCert: Pure-Init Lean 4.37.0 & Native Node TypeScript Real-Code Formal Verification Suite for honojs/hono (v5.0.5)"
+version: "1.0.0"
+date-released: "2026-12-25"
+license:
+  - "MIT"
+  - "CC0-1.0"
+  - "CC-BY-4.0"
+repository-code: "https://github.com/inSeas0n/hono-codecert"
+url: "https://jordanendres.com"
+authors:
+  - family-names: "Endres"
+    given-names: "Jordan D."
+    email: "jdendres93@gmail.com"
+    orcid: "https://orcid.org/0009-0007-1081-324X"
+keywords:
+  - "hono"
+  - "TypeScript"
+  - "Node.js"
+  - "web router security"
+  - "Lean 4"
+  - "formal verification"
+  - "bug injection"
+  - "ConstellationCore"
+  - "Palomar"
+abstract: >-
+  Pure-Init Lean 4 (v4.37.0, 0 Mathlib, 0 sorry, 0 native_decide) real-code formal verification
+  and non-vacuity BugInjection disproof campaign targeting honojs/hono tag v5.0.5 (commit
+  10314ab3bf8d90105a520dda1090aebeafc322e8, MIT, 0 node_modules in third_party/) across eight
+  live-verified 2026 security advisories and fixes (H1-H8) plus two structural mutants (M1-M2).
+  Consumes verbatim vendored ConstellationCore v1.6.0 (DOI 10.5281/zenodo.25638756) across 7/12
+  pillars (BugCert, ByteSec, CertComb, CryptoPrim, PairwiseWitness, Protocol, WireJson), proving
+  103 audited project-owned public theorems (94 zero-axiom [], 9 [propext], 0 Classical.choice,
+  0 Quot.sound), 52 Challenge.lean #guard_msgs axiom pins replayed across 5/5 independent Lean 4
+  kernels, 10/10 lowercase failing negative controls, 160/160 live origin-locked TypeScript parity
+  vectors (r = 1.0, max_abs_drift = 0.0), 10/10 isolated TempDir CVE-reintroduction kills
+  (live_repo_unchanged = true), and an Anti-Goodhart Dual-TCB Tier-1 specification boundary of
+  1.0637% (64 / 6,017 project-owned LOC; 1.4480% Lean+Python-only with 0-LOC delta vs. rc;
+  0.6090% across 10,509 full-repo LOC including 4,492 excluded vendored canon LOC). Independent
+  personal research by Jordan D. Endres with AI assistance from Gemini 4 Neon (XHigh); not
+  affiliated with, endorsed by, or sponsored by the Hono project, Yusuke Wada, Cloudflare Inc.,
+  Google LLC, Google DeepMind, Alphabet Inc., or Springer Nature / Nature Portfolio.

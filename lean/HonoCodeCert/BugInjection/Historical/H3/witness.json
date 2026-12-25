@@ -1,0 +1,18 @@
+{
+  "bug_id": "H3",
+  "category": "historical_cve",
+  "advisory_id": "GHSA-4g8q-x826-x59j",
+  "ghsa_id": "GHSA-4g8q-x826-x59j",
+  "companion_advisory": "GHSA-w7f3-43qv-6mx9",
+  "fix_commit": "05239fd2e7e457281601164603ae5454541b5de7",
+  "companion_commit": "79bd2775db214be949e258783caed80ac1e11d06",
+  "target_files": [
+    "src/utils/url.ts",
+    "src/router/trie-router/node.ts",
+    "src/router/linear-router/router.ts"
+  ],
+  "patch": "patches/H3_revert.diff",
+  "patch_sha256": "93c65cac4473797130a93fa54afe73bd577bcdc40be0264cdcc7bcb60912dfb7",
+  "witness_token": "WITNESS_H3_ROUTER_MATCH_MISMATCH_BYPASS",
+  "lean_disproof_theorem": "HonoCodeCert.BugInjection.Historical.H3.buggy_not_safe"
+}
